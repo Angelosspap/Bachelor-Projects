@@ -56,6 +56,20 @@ The visualization highlights substantial differences in the timing and magnitude
 
 All panels use a common vertical scale, allowing direct comparison of absolute case counts. However, differences in population size should be considered when interpreting these comparisons.
 
+## Monthly COVID-19 Deaths by Country
+
+This visualization presents the monthly number of reported COVID-19 deaths across the five countries from February 2020 to February 2021.
+
+![Monthly COVID-19 Deaths by Country](figures/monthly_deaths_by_country.png)
+
+Italy recorded the highest monthly number of reported deaths, while Belgium experienced pronounced mortality peaks. Greece and Denmark showed increases during the later stages of the observation period, whereas Finland maintained comparatively low numbers of reported deaths.
+
+The use of a common vertical scale allows direct comparisons of absolute death counts across countries.
+
+**Analysis:** `scripts/COVID19_Monthly_Deaths.R`
+
+**Data:** `data/All_countries.csv`
+
 ## Monthly COVID-19 Deaths per Million by Country
 
 The following visualization presents monthly reported COVID-19 deaths per million inhabitants across Belgium, Denmark, Greece, Italy, and Finland.
