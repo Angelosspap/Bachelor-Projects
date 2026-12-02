@@ -70,6 +70,20 @@ The use of a common vertical scale allows direct comparisons of absolute death c
 
 **Data:** `data/All_countries.csv`
 
+## Monthly COVID-19 Deaths-to-Cases Ratio by Country
+
+This visualization examines the monthly ratio of reported COVID-19 deaths to reported cases across the five countries.
+
+![Monthly COVID-19 deaths-to-cases ratio by country](figures/deaths_to_cases_ratio.png)
+
+Italy and Belgium exhibit the highest ratios during the early stages of the pandemic, followed by a substantial decline. Greece also displays notable peaks, while Denmark and Finland generally maintain lower ratios.
+
+The ratio provides a descriptive comparison of reported deaths relative to reported cases. However, it should not be interpreted as an individual probability of death, as it may be influenced by testing practices, reporting differences, and the time lag between infection and death.
+
+**Analysis:** `scripts/COVID19_Deaths_to_Cases_Ratio.R`
+
+**Data:** `data/All_countries.csv`
+
 ## Monthly COVID-19 Deaths per Million by Country
 
 The following visualization presents monthly reported COVID-19 deaths per million inhabitants across Belgium, Denmark, Greece, Italy, and Finland.
