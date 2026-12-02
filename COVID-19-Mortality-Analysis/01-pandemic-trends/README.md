@@ -6,11 +6,11 @@ This analysis examines the evolution of reported COVID-19 cases and deaths acros
 
 The objective is to explore how the pandemic developed across these countries, identify differences in reported cases and deaths over time, and support cross-country comparisons using population-adjusted indicators.
 
-The analysis forms part of an undergraduate academic project in Statistics and Insurance Science at the University of Piraeus, Greece.
+The analysis forms part of a group project completed in 2021 for the Special Topics in Actuarial Science course at the University of Piraeus, Greece.
 
 ## Dataset Description
 
-The analysis uses monthly COVID-19 observations covering 13 consecutive reporting periods for each of the five countries.
+The analysis uses monthly COVID-19 observations from February 2020 to February 2021, covering 13 consecutive reporting periods for each of the five countries.
 
 The dataset contains **65 observations and 7 variables**, including:
 
@@ -56,6 +56,10 @@ The visualization highlights substantial differences in the timing and magnitude
 
 All panels use a common vertical scale, allowing direct comparison of absolute case counts. However, differences in population size should be considered when interpreting these comparisons.
 
+**Analysis:** `scripts/COVID19_Country_Comparison.R`
+
+**Data:** `data/All_countries.csv`
+
 ## Monthly COVID-19 Deaths by Country
 
 This visualization presents the monthly number of reported COVID-19 deaths across the five countries from February 2020 to February 2021.
@@ -84,6 +88,20 @@ The ratio provides a descriptive comparison of reported deaths relative to repor
 
 **Data:** `data/All_countries.csv`
 
+## Monthly COVID-19 Cases per Million by Country
+
+This visualization compares monthly reported COVID-19 cases per million inhabitants across the five countries.
+
+![Monthly COVID-19 cases per million by country](figures/cases_per_million.png)
+
+Belgium exhibits the highest monthly peak, followed by Italy and Denmark. Greece also experiences a notable increase during the later reporting periods, while Finland maintains comparatively low reported case rates.
+
+Adjusting reported cases for population size provides a more meaningful basis for cross-country comparisons than absolute case counts alone.
+
+**Analysis:** `scripts/COVID19_Cases_Per_Million.R`
+
+**Data:** `data/All_countries by million.csv`
+
 ## Monthly COVID-19 Deaths per Million by Country
 
 The following visualization presents monthly reported COVID-19 deaths per million inhabitants across Belgium, Denmark, Greece, Italy, and Finland.
@@ -106,6 +124,7 @@ Unlike absolute death counts, deaths per million inhabitants account for differe
 - **ggthemes** - visualization themes
 - **CSV** - structured data storage
 
+
 ## Project Structure
 
 ```text
@@ -116,11 +135,18 @@ Unlike absolute death counts, deaths per million inhabitants account for differe
 │   └── All_countries by million.csv
 ├── scripts/
 │   ├── COVID19_Country_Comparison.R
+│   ├── COVID19_Monthly_Deaths.R
+│   ├── COVID19_Deaths_to_Cases_Ratio.R
+│   ├── COVID19_Cases_Per_Million.R
 │   └── COVID19_Deaths_Per_Million.R
 └── figures/
     ├── monthly_cases_by_country.png
+    ├── monthly_deaths_by_country.png
+    ├── deaths_to_cases_ratio.png
+    ├── cases_per_million.png
     └── deaths_per_million.png
 ```
+
 
 ## Reproducing the Visualizations
 
@@ -131,11 +157,15 @@ To reproduce the analyses:
 3. Set the R working directory to `01-pandemic-trends`.
 4. Run the scripts:
    - `scripts/COVID19_Country_Comparison.R` for monthly reported cases.
+   - `scripts/COVID19_Monthly_Deaths.R` for monthly reported deaths.
+   - `scripts/COVID19_Deaths_to_Cases_Ratio.R` for monthly deaths-to-cases ratios.
+   - `scripts/COVID19_Cases_Per_Million.R` for monthly cases per million inhabitants.
    - `scripts/COVID19_Deaths_Per_Million.R` for monthly deaths per million inhabitants.
 
 The CSV files use semicolons as separators, commas as decimal marks, and Windows Greek character encoding (`CP1253`).
 
-**Note:** Both scripts should reference their input files through the `data/` directory. If a script still uses a local path from the original project, update that path before running it from the repository.
+**Note:** All scripts should reference their input files through the `data/` directory. If a script still uses a local path from the original project, update that path before running it from the repository.
+
 ## Limitations
 
 - The analysis is based on historical reported COVID-19 data.
