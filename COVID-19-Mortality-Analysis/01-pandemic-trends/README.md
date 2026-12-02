@@ -29,7 +29,8 @@ Two datasets are included:
 - `data/All_countries.csv` - original monthly counts and cumulative totals.
 - `data/All_countries by million.csv` - population-adjusted cases and deaths per million inhabitants.
 
-Population-adjusted indicators help account for differences in population size when comparing countries.
+Population-adjusted indicators help account for differences in population size when comparing countries. 
+The population-adjusted indicators retain the original population estimates used in the 2021 analysis. These estimates differ slightly from those listed in Section 2.5 of the final project report.
 
 ## Methodology
 
