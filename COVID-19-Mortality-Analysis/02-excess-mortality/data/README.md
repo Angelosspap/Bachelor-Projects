@@ -17,7 +17,7 @@ This directory contains the dataset used for the COVID-19 excess mortality analy
 |---|---|
 | `ΧΩΡΑ` | Country |
 | `ΜΗΝΕΣ` | Month index (1–14) |
-| `ΥΠΕΡΒΑΛΟΥΣΑ.ΘΝΗΣΙΜΟΤΗΤΑ` | Excess mortality (%) |
+| `ΥΠΕΡΒΑΛΟΥΣΑ ΘΝΗΣΙΜΟΤΗΤΑ` | Excess mortality (%) |
 
 ## File Format
 
