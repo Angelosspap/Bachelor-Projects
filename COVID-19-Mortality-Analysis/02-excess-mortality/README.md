@@ -4,7 +4,7 @@
 
 This project examines excess mortality during the COVID-19 pandemic across five European countries: **Belgium, Denmark, Greece, Italy, and Finland**.
 
-The analysis is part of a larger university research project conducted at the University of Piraeus in 2021, investigating the impact of the pandemic on mortality patterns.
+The analysis forms part of a group project completed in 2021 for the Special Topics in Actuarial Science course at the University of Piraeus, Greece.
 
 Unlike reported COVID-19 deaths, excess mortality captures changes in deaths from all causes relative to an expected historical baseline. This provides a broader perspective on mortality during the pandemic.
 
@@ -42,17 +42,21 @@ Excess mortality measures the difference between observed deaths and the number 
 
 The percentage measure is expressed as:
 
-\[
+
+$$
 \text{Excess Mortality (\%)} =
 \frac{\text{Observed Deaths} - \text{Expected Deaths}}
 {\text{Expected Deaths}} \times 100
-\]
+$$
+
 
 The original research uses the corresponding mortality figures from **2015–2019** to establish the historical reference.
 
 A positive percentage indicates mortality above the expected level, while a negative percentage indicates mortality below it.
 
 Excess mortality should not be interpreted as the number of deaths directly caused by COVID-19, since it includes deaths from all causes.
+
+The dataset contains pre-calculated excess mortality percentages. The accompanying R script reproduces the visualization rather than recalculating excess mortality from raw death counts.
 
 ### Data Visualization
 
@@ -72,7 +76,7 @@ A dashed horizontal line at 0% indicates the historical reference level.
 
 ![Monthly Excess Mortality by Country](figures/excess_mortality_by_country.png)
 
-*Reproduction of Figure 2.31 from the original university research project, with English labels and an additional zero-reference line.*
+*Reproduction of Figure 2.31 from the original project, with English titles and axis labels, the original Greek country names, and an additional zero-reference line.*
 
 ### Key Observations
 
@@ -126,4 +130,4 @@ The script reads the CSV file from the `data/` directory using semicolon-separat
 **Course:** Special Topics in Actuarial Science  
 **Year:** 2021
 
-This analysis reproduces part of the original research project, *The Effect of the Pandemic on Mortality for the Present and the Future*, with an emphasis on reproducible R code and clear data visualization.
+This analysis reproduces part of the 2021 group project, *The Effect of the Pandemic on Mortality for the Present and the Future*, with an emphasis on reproducible R code and clear data visualization.
