@@ -43,11 +43,13 @@ Excess mortality measures the difference between observed deaths and the number 
 The percentage measure is expressed as:
 
 
+
 $$
-\text{Excess Mortality (\%)} =
+\text{Excess Mortality} =
 \frac{\text{Observed Deaths} - \text{Expected Deaths}}
 {\text{Expected Deaths}} \times 100
 $$
+
 
 
 The original research uses the corresponding mortality figures from **2015–2019** to establish the historical reference.
