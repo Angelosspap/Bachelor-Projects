@@ -37,20 +37,22 @@ results <- data.frame(
 )
 
 for (i in seq_len(ncol(pairs))) {
-  
+
   a <- pairs[1, i]
   b <- pairs[2, i]
-  
+
   deaths_a <- data %>%
     filter(ΧΩΡΑ == countries[a]) %>%
+    arrange(ΜΗΝΕΣ) %>%
     pull(ΘΑΝΑΤΟΙ)
-  
+
   deaths_b <- data %>%
     filter(ΧΩΡΑ == countries[b]) %>%
+    arrange(ΜΗΝΕΣ) %>%
     pull(ΘΑΝΑΤΟΙ)
-  
+
   rho <- cor(deaths_a, deaths_b, method = "spearman")
-  
+
   results <- rbind(
     results,
     data.frame(
@@ -59,12 +61,12 @@ for (i in seq_len(ncol(pairs))) {
       Spearman = rho
     )
   )
-  
+
   comparison <- data.frame(
     Country_A = deaths_a,
     Country_B = deaths_b
   )
-  
+
   p <- ggplot(
     comparison,
     aes(x = Country_A, y = Country_B)
@@ -80,8 +82,25 @@ for (i in seq_len(ncol(pairs))) {
       y = paste(country_names[b], "- Deaths")
     ) +
     theme_solarized()
-  
+
   print(p)
+
+  ggsave(
+    filename = file.path(
+      "figures",
+      "deaths",
+      paste0(
+        tolower(country_names[a]),
+        "_vs_",
+        tolower(country_names[b]),
+        "_deaths.png"
+      )
+    ),
+    plot = p,
+    width = 8,
+    height = 6,
+    dpi = 300
+  )
 }
 
 # 5. Display correlation results
