@@ -16,4 +16,4 @@ English-language documentation of selected quantitative analyses is available in
 
 ## Full Report
 
-[View the original academic project report (PDF, Greek)](COVID-19_Project_Report_GR.pdf)
+[View the original academic project report (PDF, Greek)](The%20effect%20of%20the%20pandemic%20on%20mortality%20for%20the%20present%20and%20the%20future.pdf)
