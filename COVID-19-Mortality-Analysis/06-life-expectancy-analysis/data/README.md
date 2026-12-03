@@ -2,13 +2,25 @@
 
 ## Overview
 
-This directory contains the dataset used for the pre-pandemic life expectancy analysis presented in Chapter 5.1 of the original bachelor's project (University of Piraeus, 2021).
+This directory contains the dataset used to reproduce the pre-pandemic life expectancy analysis presented in Section 5.1 of the original 2021 academic group project (University of Piraeus).
 
 ## Dataset File
 
-**`Life_Expectancy_2005_2019.xlsx`**
+[Life_Expectancy_2005_2019.xlsx](Life_Expectancy_2005_2019.xlsx)
 
-The dataset includes life expectancy at birth for five European countries:
+## Dataset Characteristics
+
+| Characteristic | Description |
+|---|---|
+| File format | Excel (.xlsx) |
+| Observations | 25 |
+| Variables | 5 |
+| Countries | 5 |
+| Reference years | 2005, 2010, 2015, 2018, 2019 |
+| Measurement unit | Years |
+| Indicator | Life expectancy at birth |
+
+The dataset covers five European countries:
 
 - Belgium
 - Denmark
@@ -16,9 +28,11 @@ The dataset includes life expectancy at birth for five European countries:
 - Italy
 - Finland
 
-The observations cover five reference years: **2005, 2010, 2015, 2018, and 2019**.
+Each country is represented by five reference-year observations.
 
 ## Variables
+
+The dataset retains the Greek column names used in the original analysis.
 
 | Column | Description |
 |---|---|
@@ -28,18 +42,30 @@ The observations cover five reference years: **2005, 2010, 2015, 2018, and 2019*
 | `ΑΝΔΡΕΣ` | Male life expectancy at birth (years) |
 | `ΣΥΝΟΛΟ` | Total life expectancy at birth (years) |
 
-The dataset contains 25 country-year observations.
-
 ## Data Source
 
 The values were compiled from **Table 5.1 of the original project**, which reports life expectancy statistics sourced from Eurostat.
 
-The Excel file was structured for use in R to reproduce the three comparative visualizations from Chapter 5.1.
+The Excel file was structured for use in R to reproduce the three comparative visualizations presented in Figures 5.1–5.3 of the original project.
 
 ## Data Processing
 
-The R script imports the Excel file using `readxl` and converts decimal-comma values into numeric format before generating the visualizations.
+The R script:
+
+- Imports the Excel dataset using `readxl`.
+- Converts decimal-comma values into numeric measurements.
+- Uses the country and reference-year variables to generate comparative line charts for female, male, and total life expectancy.
 
 No statistical imputation or predictive modeling is performed.
 
-For the analysis, methodology, and results, see the [main README](../README.md).
+## Dataset Scope
+
+The dataset contains historical life expectancy measurements for selected reference years between 2005 and 2019, rather than continuous annual observations.
+
+The life expectancy changes between 2019 and 2020 presented in the main README are sourced separately from Eurostat (Figure 5.4 of the original project) and are not included in this Excel file.
+
+## Related Resources
+
+- [Analysis methodology and results](../README.md)
+- [R scripts](../scripts/)
+- [Life expectancy visualizations](../figures/)
