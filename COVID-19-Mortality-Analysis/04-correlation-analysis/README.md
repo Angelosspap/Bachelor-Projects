@@ -25,7 +25,7 @@ The analysis uses monthly COVID-19 observations from five European countries.
 |---|---|
 | Countries | Greece, Italy, Denmark, Belgium, Finland |
 | Observations | 65 |
-| Period | 13 months per country |
+| Period | February 2020 – February 2021 (13 months per country) |
 | Main variables | Monthly cases and monthly deaths |
 | Data format | CSV |
 | Programming language | R |
@@ -81,7 +81,7 @@ The following coefficients were reported in Table 4.3 of the original analysis:
 
 The results indicate positive associations between reported monthly cases and deaths across all five countries, although the strength of these relationships varies.
 
-Minor differences in the final decimal places may occur when recalculating coefficients from the CSV.
+The Spearman correlation coefficients were independently recalculated from the included CSV dataset and confirmed to agree with the values reported in Table 4.3, which were presented to three decimal places without rounding.
 
 ## Visualizations
 
@@ -116,7 +116,7 @@ Minor differences in the final decimal places may occur when recalculating coeff
 ## Repository Structure
 
 ```text
-03-correlation-analysis/
+04-correlation-analysis/
 ├── README.md
 ├── data/
 │   ├── README.md
@@ -145,7 +145,7 @@ To reproduce the analysis:
 install.packages(c("dplyr", "ggplot2", "ggthemes"))
 ```
 
-4. Set the working directory to `03-correlation-analysis`.
+4. Set the working directory to `04-correlation-analysis`.
 5. Run the script:
 
 ```r
@@ -168,6 +168,10 @@ Therefore, the results should be interpreted as descriptive statistical associat
 
 ## Academic Context
 
-This analysis is based on a **2021 University of Piraeus group project** examining the impact of COVID-19 on mortality.
+**Institution:** University of Piraeus, Greece  
+**Course:** Special Topics in Actuarial Science  
+**Year:** 2021
 
-The present GitHub section organizes and reproduces the original cases-versus-deaths correlation analysis in a more accessible and reproducible format, with English documentation and R scripts.
+This analysis forms part of the 2021 group project, *The Effect of the Pandemic on Mortality for the Present and the Future*.
+
+The repository presents the original cases-versus-deaths correlation analysis as a structured data analysis portfolio project, with English documentation, visualizations, and R scripts.
