@@ -1,10 +1,11 @@
-# Life Expectancy Analysis (2005-2020)
+# Life Expectancy Analysis (2005–2020)
 
+**University of Piraeus | Academic Group Project | 2021**
 ## Overview
 
 This analysis examines pre-pandemic life expectancy trends across five European countries: Belgium, Denmark, Greece, Italy, and Finland.
 
-Based on Chapter 5.1 of the original bachelor's project, *The Effect of the Pandemic on Mortality for the Present and the Future* (University of Piraeus, 2021), the analysis establishes a historical baseline for understanding life expectancy patterns before the COVID-19 pandemic.
+Based on Section 5.1 of the original 2021 academic group project, *The Effect of the Pandemic on Mortality for the Present and the Future* (University of Piraeus), the analysis establishes a historical baseline for understanding life expectancy patterns before the COVID-19 pandemic.
 
 The study compares female, male, and total life expectancy, highlighting differences between countries, gender gaps, and changes over time.
 
@@ -104,6 +105,14 @@ Greek female life expectancy decreased from 84.4 years in 2018 to 84.2 years in 
 
 Despite improvements over time, Denmark recorded the lowest total life expectancy among the selected countries throughout the reference years.
 
+## Limitations
+
+- The historical dataset contains only five selected reference years rather than continuous annual observations.
+- The analysis covers five European countries and is descriptive.
+- Life expectancy at birth reflects mortality conditions during a given period and should not be interpreted as a prediction of actual individual lifespans.
+- The observed changes between 2019 and 2020 do not establish the causal effect of COVID-19 on life expectancy.
+- No statistical forecasting model is implemented in this repository.
+
 ## Reproducibility
 
 ### Requirements
@@ -149,10 +158,18 @@ The script reads the Excel dataset from the `data` directory and creates the thr
     └── total_life_expectancy.png
 ```
 
-## Project Background and Sources
+## Academic Context
 
-This analysis reproduces the pre-pandemic life expectancy comparison presented in **Chapter 5.1, Table 5.1, and Figures 5.1-5.3** of the original bachelor's project, completed at the University of Piraeus in 2021.
+**Institution:** University of Piraeus, Greece  
+**Course:** Special Topics in Actuarial Science  
+**Year:** 2021
 
-The original study used Eurostat life expectancy data to establish historical trends before examining the impact of COVID-19 on mortality and life expectancy.
+This analysis forms part of the 2021 group project, *The Effect of the Pandemic on Mortality for the Present and the Future*.
 
-**Scope:** The R visualizations in this section cover historical life expectancy trends from 2005 to 2019. Changes during 2020 are presented separately using published Eurostat figures, rather than estimates produced by the included R script.
+The repository reproduces the historical life expectancy analysis presented in Section 5.1, Table 5.1, and Figures 5.1–5.3 of the original project.
+
+The original analysis used Eurostat life expectancy data to establish historical trends before examining changes during the COVID-19 pandemic.
+
+**Scope:** The R visualizations cover historical life expectancy trends from 2005 to 2019. Changes during 2020 are presented separately using published Eurostat figures from Section 5.2 and Figure 5.4 of the original project.
+
+**Tools and techniques:** R, readxl, ggplot2, ggthemes, descriptive statistics, data visualization, demographic analysis, cross-country comparisons.
