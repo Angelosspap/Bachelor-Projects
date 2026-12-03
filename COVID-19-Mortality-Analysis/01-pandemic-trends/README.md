@@ -131,21 +131,25 @@ Unlike absolute death counts, deaths per million inhabitants account for differe
 01-pandemic-trends/
 ├── README.md
 ├── data/
+│   ├── README.md
 │   ├── All_countries.csv
 │   └── All_countries by million.csv
 ├── scripts/
+│   ├── README.md
 │   ├── COVID19_Country_Comparison.R
 │   ├── COVID19_Monthly_Deaths.R
 │   ├── COVID19_Deaths_to_Cases_Ratio.R
 │   ├── COVID19_Cases_Per_Million.R
 │   └── COVID19_Deaths_Per_Million.R
 └── figures/
+    ├── README.md
     ├── monthly_cases_by_country.png
     ├── monthly_deaths_by_country.png
     ├── deaths_to_cases_ratio.png
     ├── cases_per_million.png
     └── deaths_per_million.png
 ```
+
 
 
 ## Reproducing the Visualizations
@@ -164,7 +168,7 @@ To reproduce the analyses:
 
 The CSV files use semicolons as separators, commas as decimal marks, and Windows Greek character encoding (`CP1253`).
 
-**Note:** All scripts should reference their input files through the `data/` directory. If a script still uses a local path from the original project, update that path before running it from the repository.
+**Note:** All scripts use relative file paths to access their input datasets in the data/ directory. The scripts generate visualizations in R, while the saved PNG files are available in the figures/ directory.
 
 ## Limitations
 
