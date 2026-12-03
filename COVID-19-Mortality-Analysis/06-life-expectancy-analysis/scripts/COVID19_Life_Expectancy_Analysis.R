@@ -1,4 +1,6 @@
 # COVID-19 Life Expectancy Analysis
+# University of Piraeus — 2021
+# Reproduction of Figures 5.1–5.3
 # Five European countries, 2005–2019
 
 library(readxl)
@@ -23,7 +25,7 @@ life_data$ΣΥΝΟΛΟ <- as.numeric(
 
 # Function to generate a life expectancy plot
 plot_life_expectancy <- function(data, variable, title, y_label) {
-  
+
   ggplot(
     data,
     aes(
@@ -66,6 +68,14 @@ female_plot <- plot_life_expectancy(
 
 print(female_plot)
 
+ggsave(
+  filename = "figures/female_life_expectancy.png",
+  plot = female_plot,
+  width = 8,
+  height = 6,
+  dpi = 300
+)
+
 # Figure 5.2: Male Life Expectancy
 male_plot <- plot_life_expectancy(
   life_data,
@@ -76,6 +86,14 @@ male_plot <- plot_life_expectancy(
 
 print(male_plot)
 
+ggsave(
+  filename = "figures/male_life_expectancy.png",
+  plot = male_plot,
+  width = 8,
+  height = 6,
+  dpi = 300
+)
+
 # Figure 5.3: Total Life Expectancy
 total_plot <- plot_life_expectancy(
   life_data,
@@ -85,3 +103,11 @@ total_plot <- plot_life_expectancy(
 )
 
 print(total_plot)
+
+ggsave(
+  filename = "figures/total_life_expectancy.png",
+  plot = total_plot,
+  width = 8,
+  height = 6,
+  dpi = 300
+)
