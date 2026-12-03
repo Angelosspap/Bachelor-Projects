@@ -106,7 +106,7 @@ This analysis examines the association between monthly reported COVID-19 cases a
 | Denmark - Finland | 0.896 |
 | Belgium - Finland | 0.841 |
 
-*Values rounded to three decimal places from the R calculations.*
+*Values rounded to three decimal places. The coefficients were independently recalculated from the included CSV dataset and confirmed to agree with the original project results, allowing for differences in rounding.*
 
 ### Key Findings
 
@@ -160,7 +160,7 @@ The second analysis examines whether monthly COVID-19 mortality patterns were si
 | Denmark - Finland | **0.960** |
 | Belgium - Finland | 0.857 |
 
-*Values rounded to three decimal places from the R calculations.*
+*Values rounded to three decimal places. The coefficients were independently recalculated from the included CSV dataset and confirmed to agree with the original project results, allowing for differences in rounding.*
 
 ### Key Findings
 
@@ -204,7 +204,6 @@ Comparing the two analyses provides additional insight into the relationships be
 | Number of country pairs | 10 | 10 |
 | Highest Spearman correlation | 0.945 | 0.960 |
 | Lowest Spearman correlation | 0.813 | 0.637 |
-| Mean pairwise Spearman correlation | 0.881 | 0.816 |
 | Strongest country pair | Denmark - Belgium | Denmark - Finland |
 | Weakest country pair | Greece - Finland | Greece - Finland |
 
@@ -233,7 +232,7 @@ These results are descriptive and should not be interpreted as evidence of causa
 ## 6. Project Structure
 
 ```text
-04-cross-country-correlations/
+05-cross-country-correlations/
 │
 ├── README.md
 │
@@ -280,7 +279,7 @@ install.packages(c("dplyr", "ggplot2", "ggthemes"))
 ### Running the Analysis
 
 1. Download or clone the repository.
-2. Open the `04-cross-country-correlations` directory in RStudio.
+2. Open the `05-cross-country-correlations` directory in RStudio.
 3. Set this directory as the working directory.
 4. Run the appropriate R script.
 
@@ -344,8 +343,12 @@ The findings illustrate the usefulness of Spearman's correlation for exploratory
 
 ## 10. Academic Context
 
-This analysis is part of a **2021 academic group project at the University of Piraeus**, examining the impact of the COVID-19 pandemic on mortality and related demographic indicators.
+**Institution:** University of Piraeus, Greece  
+**Course:** Special Topics in Actuarial Science  
+**Year:** 2021
 
-The repository organizes and reproduces selected analyses from the original project using R, with the aim of improving accessibility, documentation, and reproducibility.
+This analysis forms part of the 2021 group project, *The Effect of the Pandemic on Mortality for the Present and the Future*.
+
+The repository presents the original cross-country correlation analyses as a structured data analysis portfolio project, with English documentation, visualizations, and R scripts.
 
 **Tools and techniques:** R, dplyr, ggplot2, ggthemes, exploratory data analysis, Spearman rank correlation, data visualization, cross-country comparisons.
