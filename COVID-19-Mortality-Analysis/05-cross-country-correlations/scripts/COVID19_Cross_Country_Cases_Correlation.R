@@ -42,12 +42,14 @@ for (i in seq_len(ncol(pairs))) {
   b <- pairs[2, i]
   
   cases_a <- data %>%
-    filter(ΧΩΡΑ == countries[a]) %>%
-    pull(ΚΡΟΥΣΜΑΤΑ)
-  
-  cases_b <- data %>%
-    filter(ΧΩΡΑ == countries[b]) %>%
-    pull(ΚΡΟΥΣΜΑΤΑ)
+  filter(ΧΩΡΑ == countries[a]) %>%
+  arrange(ΜΗΝΕΣ) %>%
+  pull(ΚΡΟΥΣΜΑΤΑ)
+
+cases_b <- data %>%
+  filter(ΧΩΡΑ == countries[b]) %>%
+  arrange(ΜΗΝΕΣ) %>%
+  pull(ΚΡΟΥΣΜΑΤΑ)
   
   rho <- cor(cases_a, cases_b, method = "spearman")
   
@@ -82,6 +84,23 @@ for (i in seq_len(ncol(pairs))) {
     theme_solarized()
   
   print(p)
+
+  ggsave(
+    filename = file.path(
+      "figures",
+      "cases",
+      paste0(
+        tolower(country_names[a]),
+        "_vs_",
+        tolower(country_names[b]),
+        "_cases.png"
+      )
+    ),
+    plot = p,
+    width = 8,
+    height = 6,
+    dpi = 300
+  )
 }
 
 # 5. Display correlation results
