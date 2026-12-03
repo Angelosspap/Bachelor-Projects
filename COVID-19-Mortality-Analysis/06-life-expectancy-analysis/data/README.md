@@ -58,6 +58,17 @@ The R script:
 
 No statistical imputation or predictive modeling is performed.
 
+## Data Validation
+
+The dataset was independently checked against Table 5.1 of the original project.
+
+- All 75 life expectancy values match the original table.
+- No missing values were identified.
+- No duplicate country-year observations were identified.
+- Each country contains exactly five reference-year observations.
+
+No numerical discrepancies were identified between the included Excel dataset and the original project report.
+
 ## Dataset Scope
 
 The dataset contains historical life expectancy measurements for selected reference years between 2005 and 2019, rather than continuous annual observations.
