@@ -55,13 +55,13 @@ This motivated the use of nonparametric statistical methods in subsequent analys
 
 | Country | Shapiro-Wilk results |
 |---|---|
-| Belgium | See Table 3.1 of the project |
+| Belgium | [View results](figures/shapiro_belgium.png) |
 | Denmark | [View results](figures/shapiro_denmark.png) |
 | Finland | [View results](figures/shapiro_finland.png) |
 | Greece | [View results](figures/shapiro_greece.png) |
 | Italy | [View results](figures/shapiro_italy.png) |
 
-The Belgian results are referenced through the project rather than an additional screenshot because a discrepancy was identified between a reproduced statistic and Table 3.1.
+All five archived Shapiro-Wilk outputs have been checked against the corresponding tables in the final project report.
 
 ### 2.2 Kruskal-Wallis Test by Country
 
@@ -220,7 +220,7 @@ These findings describe differences in reported case distributions; they do not 
     └── kruskal_*.png
 ```
 
-The six CSV files contain the monthly population-adjusted data used for the visualizations. The `figures/` directory contains the 12 recreated charts and archived RStudio statistical-test outputs.
+The six CSV files contain the monthly population-adjusted data used for the visualizations. The `figures/` directory contains 12 recreated charts and 22 archived RStudio statistical-test outputs, covering all Shapiro-Wilk and Kruskal-Wallis tests reported in Chapter 3 of the project.
 
 ## 6. Reproducibility
 
