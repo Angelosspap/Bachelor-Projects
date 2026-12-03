@@ -38,7 +38,7 @@ Population-adjusted COVID-19 case rates were used where appropriate to support c
 
 ## 2. Statistical Methodology
 
-### 2.1 Shapiro-ilk Normality Test by Country
+### 2.1 Shapiro-Wilk Normality Test by Country
 
 The Shapiro-Wilk test was applied separately to the six age groups within each country.
 
@@ -250,9 +250,10 @@ The script expects the six CSV files to be located in `03-nonparametric-statisti
 
 ## 7. Academic Context
 
-This analysis forms part of the bachelor's project:
+**Institution:** University of Piraeus, Greece  
+**Course:** Special Topics in Actuarial Science  
+**Year:** 2021
 
-*The Effect of the Pandemic on Mortality for the Present and the Future*  
-**University of Piraeus, 2021**
+This analysis forms part of the 2021 group project, *The Effect of the Pandemic on Mortality for the Present and the Future*.
 
-The repository presents selected data, statistical outputs, code, and visualizations from the original academic work as a structured data analysis portfolio project.
+The repository presents selected data, statistical outputs, code, and visualizations from the original project as a structured data analysis portfolio project.
