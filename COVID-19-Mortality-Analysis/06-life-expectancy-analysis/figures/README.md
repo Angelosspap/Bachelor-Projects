@@ -30,6 +30,14 @@ The visualizations use five selected reference years rather than continuous annu
 
 The published Eurostat comparison of life expectancy changes between 2019 and 2020 (Figure 5.4 of the original project) is summarized separately in the main README and is not reproduced by the included R script.
 
+## Validation
+
+All three visualizations were visually compared with Figures 5.1–5.3 of the original project report.
+
+The reproduced figures preserve the historical trends, country comparisons, reference years, and visual styling of the original analysis.
+
+No substantial visual discrepancies were identified.
+
 ## Related Resources
 
 - [Analysis methodology and results](../README.md)
