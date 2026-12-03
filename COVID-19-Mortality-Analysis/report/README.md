@@ -13,3 +13,7 @@ This directory contains the full academic report of the 2021 group project compl
 The report contains the theoretical background, statistical methodology, detailed analyses, results, conclusions, and references.
 
 English-language documentation of selected quantitative analyses is available in the [main project directory](../README.md).
+
+## Full Report
+
+[View the original academic project report (PDF, Greek)](COVID-19_Project_Report_GR.pdf)
