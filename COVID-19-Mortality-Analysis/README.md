@@ -250,7 +250,7 @@ Additional information about dataset validation, figure reproduction, and execut
 
 The full academic report is available in Greek and includes the theoretical background, statistical methodology, detailed analyses, results, conclusions, and references.
 
-[View the original academic project report (PDF, Greek)](The%20effect%20of%20the%20pandemic%20on%20mortality%20for%20the%20present%20and%20the%20future.pdf)
+[View the original project report (PDF, Greek)](report/The%20effect%20of%20the%20pandemic%20on%20mortality%20for%20the%20present%20and%20the%20future.pdf)
 
 The repository provides English-language documentation of selected quantitative analyses from the report.
 
