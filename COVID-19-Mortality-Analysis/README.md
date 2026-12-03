@@ -193,6 +193,9 @@ COVID-19-Mortality-Analysis/
 ├── 04-correlation-analysis/
 ├── 05-cross-country-correlations/
 └── 06-life-expectancy-analysis/
+└── report/
+    ├── README.md
+    └── The effect of the pandemic on mortality for the present and the future.pdf
 ```
 
 Each analysis module contains its own documentation, datasets, R scripts, and visualizations, where applicable.
@@ -256,8 +259,12 @@ This repository presents a structured reproduction and documentation of selected
 
 The focus is on preserving the original statistical methodology and results while improving code organization, documentation, accessibility, and reproducibility.
 
+
 ## Data Sources
 
 The datasets and published statistics included in this repository are based on the materials used in the original 2021 project, including Eurostat life expectancy statistics.
 
 Further information about data sources, dataset characteristics, and processing procedures is provided in the individual analysis modules.
+
+
+[View the original project report (PDF, Greek)](report/The%20effect%20of%20the%20pandemic%20on%20mortality%20for%20the%20present%20and%20the%20future.pdf)
