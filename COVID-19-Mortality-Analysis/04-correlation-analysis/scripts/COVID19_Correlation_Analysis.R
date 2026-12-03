@@ -53,4 +53,16 @@ for (i in seq_along(countries)) {
     theme_solarized()
   
   print(p)
+
+  ggsave(
+    filename = file.path(
+      "figures",
+      paste0(tolower(country_names[i]), "_cases_vs_deaths.png")
+    ),
+    plot = p,
+    width = 8,
+    height = 6,
+    dpi = 300
+  )
 }
+
